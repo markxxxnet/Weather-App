@@ -1,0 +1,136 @@
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  height: 100vh;
+  background: linear-gradient(135deg, #87ceeb, #f0f8ff);
+  color: #000;
+}
+
+body.night {
+  background: linear-gradient(135deg, #0f2027, #203a43);
+  color: #fff;
+}
+
+/* Full Dashboard Layout */
+.app-dashboard {
+  display: flex;
+  width: 100%;
+  height: 100vh;
+  gap: 20px;
+  padding: 20px;
+}
+
+/* Sidebar (Weather + Forecast) */
+.sidebar {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  overflow-y: auto; /* allow small overflow if forecast is long */
+}
+
+/* Map Panel */
+.map-panel {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Theme selector + search */
+.theme-control {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1rem;
+}
+
+.search {
+  display: flex;
+  gap: 10px;
+}
+
+input {
+  flex: 1;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: none;
+  font-size: 1rem;
+}
+
+button {
+  padding: 10px 16px;
+  border-radius: 10px;
+  border: none;
+  background: linear-gradient(135deg, #4cafef, #1e90ff);
+  color: #fff;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+button:hover {
+  transform: translateY(-2px);
+}
+
+/* Weather Card */
+.weather-card {
+  background: rgba(255, 255, 255, 0.35);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.weather-card img {
+  width: 100px;
+  height: 100px;
+}
+
+/* Forecast Cards */
+.forecast {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.forecast-card {
+  flex: 1 1 80px;
+  background: rgba(255,255,255,0.25);
+  padding: 10px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+/* Map Card */
+.map-card {
+  background: #fff;
+  border-radius: 20px;
+  height: 100%;
+  padding: 10px;
+  box-shadow: 0 12px 28px rgba(0,0,0,0.15);
+}
+
+body.night .map-card {
+  background: rgba(26,26,26,0.95);
+}
+
+#map {
+  width: 100%;
+  height: 100%;
+  border-radius: 16px;
+}
+
+/* Error Message */
+.error {
+  color: #ff4d4d;
+  font-weight: 600;
+  margin-top: 5px;
+}

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Weather App</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Leaflet Map CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="day">
+
+  <div class="app-dashboard">
+
+    <!-- Sidebar: Weather + Forecast -->
+    <div class="sidebar">
+      <h1>🌤️ Weather App</h1>
+
+      <!-- Theme Selector -->
+      <div class="theme-control">
+        <label>Theme:</label>
+        <select id="themeSelect">
+          <option value="auto">Auto</option>
+          <option value="day">Day</option>
+          <option value="night">Night</option>
+        </select>
+      </div>
+
+      <!-- Search -->
+      <div class="search">
+        <input type="text" id="cityInput" placeholder="Enter city name" />
+        <button id="searchBtn">Search</button>
+      </div>
+
+      <p id="error" class="error"></p>
+
+      <!-- Weather Card -->
+      <div class="weather-card">
+        <h2 id="cityName">City Name</h2>
+        <img id="weatherIcon" />
+        <p id="temperature">0°C</p>
+        <p id="humidity">💧 Humidity: 0%</p>
+      </div>
+
+      <!-- Forecast Cards -->
+      <div class="forecast" id="forecast">
+        <!-- Forecast cards injected here -->
+      </div>
+    </div>
+
+    <!-- Map Panel -->
+    <div class="map-panel">
+      <div class="map-card">
+        <div id="map"></div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Leaflet JS -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
